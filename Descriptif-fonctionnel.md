@@ -29,3 +29,12 @@ il suffit de faire un clic sur la croix rouge lorsque on survole un todo.Voir im
 il faut faire un clic dans le cercle à coter du todo afin de faire apparaître une virgule verte. Voir image ci-dessous.
 
 ![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/validTodo.png)
+
+## Pour annuler rendre actif un todo :
+
+Comme pour la valider il suffit de faire un clic dans le cercle et le todo redevient  «  à faire ». 
+
+## Pour valider ou dévalider l’ensemble des todos :
+
+Il suffit de de faire un clic sur la flèche inversé en haut a gauche de la liste. Voir image ci-dessous.
+
