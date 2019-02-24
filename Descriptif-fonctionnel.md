@@ -23,3 +23,7 @@ il suffit de faire un double clic sur un todo pour le modifier en modifiant le t
 il suffit de faire un clic sur la croix rouge lorsque on survole un todo.
 
 ![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/supprimerTodo.png)
+
+## Pour valider un todo et finir une tache :
+
+il faut faire un clic dans le cercle à coter du todo afin de faire apparaître une virgule verte. Voir image ci-dessous.
