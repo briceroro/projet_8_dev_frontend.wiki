@@ -17,3 +17,7 @@ il suffit de faire  un clic sur l’input ou est inscrit « what needs to be do
 il suffit de faire un double clic sur un todo pour le modifier en modifiant le texte de celui-ci, voir image ci-dessous.
 
 ![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/modifiTodo.png)
+
+## Pour supprimer un todo :
+
+il suffit de faire un clic sur la croix rouge lorsque on survole un todo.
