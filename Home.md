@@ -1,0 +1,14 @@
+
+Bienvenue dans le wiki du projet 8 de la formation développeur d'application frontend OpenClassrooms.
+
+Le wiki est composé de : 
+
+[L'Enoncé.](https://www.google.com)
+
+[Le descriptif fonctionnel.](https://www.google.com)
+
+[Le descriptif technique.](https://www.google.com)
+
+[La correction des bug et de l'amélioration du code.](https://www.google.com)
+
+[L'audit du site concurrent.](https://www.google.com)
