@@ -41,3 +41,7 @@ Il suffit de de faire un clic sur la flèche inversé en haut a gauche de la lis
 ![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/validAll.png)
 
 ![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/unvalidAll.jpg)
+
+## Pour filtrer les todos :
+
+En dessous des todos sont inscrit all ,Active, Completed. Il suffit de faire un clic sur l’un deux pour choisir la catégorie a afficher. Voir les exemples ci-dessous.
