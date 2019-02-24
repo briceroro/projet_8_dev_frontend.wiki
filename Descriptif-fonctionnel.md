@@ -30,7 +30,7 @@ il faut faire un clic dans le cercle à coter du todo afin de faire apparaître 
 
 ![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/validTodo.png)
 
-## Pour annuler rendre actif un todo :
+## Pour rendre actif( auparavant completed) un todo :
 
 Comme pour la valider il suffit de faire un clic dans le cercle et le todo redevient  «  à faire ». 
 
@@ -45,3 +45,14 @@ Il suffit de de faire un clic sur la flèche inversé en haut a gauche de la lis
 ## Pour filtrer les todos :
 
 En dessous des todos sont inscrit all ,Active, Completed. Il suffit de faire un clic sur l’un deux pour choisir la catégorie a afficher. Voir les exemples ci-dessous.
+
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/filtre1.png)
+
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/filtre2.png)
+
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/filtre3.png)
+
+## Pour effacer les todos terminés : 
+
+Il suffit de faire un clic sur le bouton clear completed.
+
