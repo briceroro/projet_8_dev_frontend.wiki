@@ -20,7 +20,7 @@ il suffit de faire un double clic sur un todo pour le modifier en modifiant le t
 
 ## Pour supprimer un todo :
 
-il suffit de faire un clic sur la croix rouge lorsque on survole un todo.
+il suffit de faire un clic sur la croix rouge lorsque on survole un todo.Voir image ci-dessous.
 
 ![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/supprimerTodo.png)
 
