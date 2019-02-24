@@ -10,3 +10,9 @@ Notre site s’ouvre sur une page simple nous demandant de créer un todo.
 
 il suffit de faire  un clic sur l’input ou est inscrit « what needs to be done ? » et d’y inscrire ce que vous souhaitez. Cela permettra de créer un todo comme l’image ci-dessous.
 
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/creerUnTodo.png)
+
+## Modifier un todo :
+
+il suffit de faire un double clic sur un todo pour le modifier en modifiant le texte de celui-ci, voir image ci-dessous.
+
