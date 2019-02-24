@@ -38,3 +38,6 @@ Comme pour la valider il suffit de faire un clic dans le cercle et le todo redev
 
 Il suffit de de faire un clic sur la flèche inversé en haut a gauche de la liste. Voir image ci-dessous.
 
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/validAll.png)
+
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/unvalidAll.jpg)
