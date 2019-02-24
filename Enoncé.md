@@ -6,7 +6,7 @@ Vous venez d'intégrer une petite équipe qui pense que tous les problèmes du m
 
 Commencez par télécharger le code du projet :
 
-Télécharger le projet
+[Télécharger le projet](https://s3-eu-west-1.amazonaws.com/static.oc-static.com/prod/courses/files/project-8-frontend/todo-list-project.zip)
 
 Regardez comment il est structuré et essayez de comprendre comment il fonctionne. Votre mission sera de corriger des bugs, ajouter des tests, et optimiser sa performance.
 
