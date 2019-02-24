@@ -10,6 +10,8 @@ Commencez par télécharger le code du projet :
 
 Regardez comment il est structuré et essayez de comprendre comment il fonctionne. Votre mission sera de corriger des bugs, ajouter des tests, et optimiser sa performance.
 
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/15083988221397_Screen%20Shot%202017-10-17%20at%2010.52.21%20AM.png)
+
 À vous de faire la meilleur application 
 À vous de faire la meilleur application "to-do list" au monde !
 Etape 1 : Corrigez les bugs
