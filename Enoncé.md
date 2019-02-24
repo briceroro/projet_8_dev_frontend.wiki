@@ -1,3 +1,5 @@
+
+votre audit
 Dans le monde professionnel, on est souvent amené à reprendre un projet existant. Que faire quand vous vous retrouvez avec le code de quelqu'un d'autre ? Comment l'améliorer ? Voilà un savoir-faire qui vous sera très utile au quotidien !
 
 En effet, faire un projet de bout en bout est "facile" : on connaît son fonctionnement sur le bout des doigts. En revanche, on se rend vite compte qu'il est plus dur de reprendre le travail de quelqu'un d'autre... surtout quand il n'a pas de tests !
@@ -59,14 +61,15 @@ Maintenant que vous connaissez ce code par cœur, vous pouvez facilement ajouter
 
 Pour le dire plus simplement, il faut documenter les éléments suivants :
 
-le projet lui-même (l'usage non technique)
-comment il fonctionne techniquement
-votre audit
-Vous pouvez utiliser le format que vous souhaitez (ex. un wiki sur Github, un document en format texte, etc).
+* le projet lui-même (l'usage non technique)
+* comment il fonctionne techniquement
+* Vous pouvez utiliser le format que vous souhaitez (ex. un wiki sur Github, un document en format texte, etc).
 
-Fichiers à fournir
-La base de code mise à jour avec les améliorations et les tests
-La documentation technique de votre projet, y compris votre audit, sous le format que vous souhaitez
+## Fichiers à fournir
+
+* La base de code mise à jour avec les améliorations et les tests
+* La documentation technique de votre projet, y compris votre audit, sous le format que vous souhaitez
+
 Pour ce projet, la validation s’effectuera par un mentor validateur lors d’une soutenance filmée.
 Votre mentor accompagnateur fera la demande de soutenance quand vous aurez de la visibilité sur la complétion du projet.
 
