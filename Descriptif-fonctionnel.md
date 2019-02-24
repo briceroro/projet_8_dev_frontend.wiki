@@ -27,3 +27,5 @@ il suffit de faire un clic sur la croix rouge lorsque on survole un todo.
 ## Pour valider un todo et finir une tache :
 
 il faut faire un clic dans le cercle à coter du todo afin de faire apparaître une virgule verte. Voir image ci-dessous.
+
+![](https://github.com/briceroro/projet_8_dev_frontend/blob/master/photo%20wiki/validTodo.png)
