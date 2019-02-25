@@ -85,3 +85,4 @@ Nous pouvons voir qu’en plus des ressources que nous coûte Jquery nous ne l�
 * Mieux gérer l’ordre et le chargement des ressources .
 * Éviter au maximum l’utilisation de script externe .
 * Réduire au maximum la taille des ressources à chargés ( minifier, zip...)
+* Optimiser l'utilisation du cache
