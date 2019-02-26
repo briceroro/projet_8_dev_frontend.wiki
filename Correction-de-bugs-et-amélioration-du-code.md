@@ -1,10 +1,10 @@
 ## Corrections des bugs
 
-**bug 1 :** ligne 95 dans controller ,js ( addd au lieu de add)
+**bug 1 :** ligne 95 dans controller.js ( addd au lieu de add)
 
 **bug2 :** ligne 19 label relié a aucun id dans le html ( rajout id dans le input )
 
-**bug secondaire :** fichier HTML Jasmine sans  <meta charset="utf-8">
+**bug secondaire :** fichier HTML Jasmine sans  <meta charset="utf-8">( provoquait une erreur d'affichage sur Firefox)
 
 ## modifications du code :
 
