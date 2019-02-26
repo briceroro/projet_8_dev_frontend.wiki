@@ -5,7 +5,7 @@ Le wiki est composé de :
 
 [L'Enoncé.](https://github.com/briceroro/projet_8_dev_frontend/wiki/Enonc%C3%A9)
 
-[Le descriptif fonctionnel.](https://www.google.com)
+[Le descriptif fonctionnel.](https://github.com/briceroro/projet_8_dev_frontend/wiki/Descriptif-fonctionnel)
 
 [Le descriptif technique.](https://www.google.com)
 
