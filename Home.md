@@ -9,6 +9,6 @@ Le wiki est composé de :
 
 [Le descriptif technique.](https://github.com/briceroro/projet_8_dev_frontend/wiki/Descriptif-technique)
 
-[La correction des bug et de l'amélioration du code.](https://www.google.com)
+[La correction des bug et de l'amélioration du code.](https://github.com/briceroro/projet_8_dev_frontend/wiki/Correction-de-bugs-et-am%C3%A9lioration-du-code)
 
 [L'audit du site concurrent.](https://www.google.com)
