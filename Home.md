@@ -11,4 +11,4 @@ Le wiki est composé de :
 
 [La correction des bug et de l'amélioration du code.](https://github.com/briceroro/projet_8_dev_frontend/wiki/Correction-de-bugs-et-am%C3%A9lioration-du-code)
 
-[L'audit du site concurrent.](https://www.google.com)
+[L'audit du site concurrent.](https://github.com/briceroro/projet_8_dev_frontend/wiki/Audit-du-site-concurent)
