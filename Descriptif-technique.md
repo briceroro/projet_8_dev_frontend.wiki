@@ -1,10 +1,11 @@
 
 # Le projet est diviser en 3 partie:
 
-## la partie node module:
+## la partie node modules:
 
 * Installation du framework Jasmine pour les tests
 * Installation des fichiers complémentaires todomvc pour gérer certaines fonctions du site.
+* des fichiers de licence et package.JSON
 
 ## les tests unitaires:
 
@@ -19,7 +20,7 @@ il est composé :
 
 * du fichier html 
 * d’un dossier Js qui regroupe les fonction du site (décrit ci-dessous).
-* des fichiers de licence et package.JSON
+
 
 ### app.js:
 
