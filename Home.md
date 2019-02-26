@@ -1,5 +1,5 @@
 
-Bienvenue dans le wiki du projet 8 de la formation développeur d'applicationFrontend OpenClassrooms.
+Bienvenue dans le wiki du projet 8 de la formation développeur d'application-Frontend OpenClassrooms.
 
 Le wiki est composé de : 
 
