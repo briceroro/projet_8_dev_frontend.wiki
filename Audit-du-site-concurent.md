@@ -1,10 +1,11 @@
 
 
-La partie performance est analysé avec l’outil Google PageSpeed car cette partie sur la console du navigateur est trop dépendante du matériel sur le quel est installé le navigateur.
+
+L'analyse est faite a partir de la console de Chrome avec un complément de l'outil Google pageSpeed  pour avoir un résultat moins dépendant du matériel utilisé)
 
 L’analyse est complété par l’outil Coverage de la console de Chrome.
 
-## Score général sur l'outil Google PageSpeed
+## Score général sur la console et  Google PageSpeed
 
 **Sur ordinateur**
 
