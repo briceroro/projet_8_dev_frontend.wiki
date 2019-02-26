@@ -3,7 +3,7 @@ Bienvenue dans le wiki du projet 8 de la formation développeur d'application-Fr
 
 Le wiki est composé de : 
 
-[L'Enoncé.](https://www.google.com)
+[L'Enoncé.](https://github.com/briceroro/projet_8_dev_frontend/wiki/Enonc%C3%A9)
 
 [Le descriptif fonctionnel.](https://www.google.com)
 
