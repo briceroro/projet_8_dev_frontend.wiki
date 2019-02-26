@@ -1,4 +1,4 @@
-## Correction de bugs
+## Corrections des bugs
 
 **bug 1 :** ligne 95 dans controller ,js ( addd au lieu de add)
 
