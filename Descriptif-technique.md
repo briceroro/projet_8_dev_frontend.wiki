@@ -83,7 +83,7 @@ il est composé :
 
 ### helpers.js:
 
-**window.qs (): ** sert à récupérer des élément avec le sélecteur CSS querySelector. ( qs = querySelector)
+**window.qs ():** sert à récupérer des élément avec le sélecteur CSS querySelector. ( qs = querySelector)
 
 **window.qsa ():** sert à récupérer des élément avec le sélecteur CSS querySelectorAll. ( qsa = querySelectorAll)
 
