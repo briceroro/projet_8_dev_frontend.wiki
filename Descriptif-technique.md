@@ -2,6 +2,7 @@
 # Le projet est divisé en 3 partie:
 
 ## la partie node modules:
+Afin d'installer les modules il faut utiliser NPM.
 
 * Installation du framework Jasmine pour les tests
 * Installation des fichiers complémentaires todomvc pour gérer certaines fonctions du site.
